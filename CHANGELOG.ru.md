@@ -13,6 +13,16 @@
 
 ### Исправлено
 
+## [15.7.0] - 2026-12-22
+
+### Изменено
+
+- Изменена генерация кода для аргументов и возвращаемого типа для функций и процедур в PostgreSQL.
+
+### Исправлено
+
+- Исправлена ошибка при загрузке файла схемы.
+
 ## [15.6.1] - 2026-11-26
 
 ### Исправлено
@@ -319,7 +329,8 @@
 - Исправлена ошибка с работой настроек при сохранении объектов в проект.
 - Исправлены ложные различия при игнорировании порядка колонок таблицы.
 
-[Новое]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.6.1...HEAD
+[Новое]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.7.0...HEAD
+[15.7.0]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.6.1...v15.7.0
 [15.6.1]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.6.0...v15.6.1
 [15.6.0]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.5.0...v15.6.0
 [15.5.0]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.4.0...v15.5.0
