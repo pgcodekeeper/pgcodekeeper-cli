@@ -29,7 +29,11 @@ CREATE SERVER test_server_3 FOREIGN DATA WRAPPER test_fdw11;
 
 ALTER SERVER test_server_3 OWNER TO khazieva_gr;
 
-CREATE OR REPLACE FUNCTION public.f1(a text = NULL::text, c text = NULL::text[], VARIADIC c text[] = NULL::text[]) RETURNS text
+CREATE OR REPLACE FUNCTION public.f1(
+  a text = NULL::text,
+  c text = NULL::text[],
+  VARIADIC c text[] = NULL::text[])
+    RETURNS text
     LANGUAGE plpgsql
     AS $$
 begin

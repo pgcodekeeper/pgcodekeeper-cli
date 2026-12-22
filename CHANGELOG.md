@@ -13,6 +13,16 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Fixed
 
+## [15.7.0] - 2026-12-22
+
+### Changed
+
+- Changed code generation for arguments and return types of functions and procedures in PostgreSQL. 
+
+### Fixed
+
+- Fixed an error when loading a schema file.
+
 ## [15.6.1] - 2026-11-26
 
 ### Fixed
@@ -321,7 +331,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Fixed a bug with the settings when saving objects to a project.
 - Fixed false differences when ignoring table column order.
 
-[Unreleased]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.6.1...HEAD
+[Unreleased]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.7.0...HEAD
+[15.7.0]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.6.1...v15.7.0
 [15.6.1]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.6.0...v15.6.1
 [15.6.0]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.5.0...v15.6.0
 [15.5.0]: https://github.com/pgcodekeeper/pgcodekeeper-cli/compare/v15.4.0...v15.5.0
